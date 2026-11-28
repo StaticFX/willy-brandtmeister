@@ -1,0 +1,2 @@
+#Enable additional development logging for Gearwork.
+enableDebugLogging = false

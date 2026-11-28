@@ -1,0 +1,67 @@
+[
+  {
+    "user": {
+      "type": "player",
+      "name": "ChineseHackerMan",
+      "uniqueId": "846d2a48-20db-4eee-8621-dbfc60ffa22f"
+    },
+    "time": 1795105188087,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/SwCxDOyHyt"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "ChineseHackerMan",
+      "uniqueId": "846d2a48-20db-4eee-8621-dbfc60ffa22f"
+    },
+    "time": 1793826848406,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/KleoTMhT5v"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "ChineseHackerMan",
+      "uniqueId": "846d2a48-20db-4eee-8621-dbfc60ffa22f"
+    },
+    "time": 1793826417105,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/BSRiM20dgF"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "ChineseHackerMan",
+      "uniqueId": "846d2a48-20db-4eee-8621-dbfc60ffa22f"
+    },
+    "time": 1793826382060,
+    "type": "Profiler (live)",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/EcL2lYaQhv"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "ChineseHackerMan",
+      "uniqueId": "846d2a48-20db-4eee-8621-dbfc60ffa22f"
+    },
+    "time": 1793392095553,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/Hd78xqAeeT"
+    }
+  }
+]

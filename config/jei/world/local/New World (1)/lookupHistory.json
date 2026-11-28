@@ -1,0 +1,7 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"ae2:singularity"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"ae2omnicells:multidimensional_expansion_circuit_print"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"ae2omnicells:multidimensional_expansion_processor"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"ae2omnicells:quantum_omni_cell_component_256m"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

@@ -1,0 +1,3 @@
+#.
+#Always open file manager in admin mode
+alwaysUseAdminMode = false
