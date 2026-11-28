@@ -7198,6 +7198,48 @@
             ]
         },
         {
+            "pakku_id": "qZ8DYDOSGSVOOvgB",
+            "pakku_links": [
+                "7uIfDNvj8OmcLcJD"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "dynamictreesplus"
+            },
+            "name": {
+                "modrinth": "Dynamic Trees Plus"
+            },
+            "id": {
+                "modrinth": "qaO9Dqpu"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "DynamicTreesPlus-neoforge-1.21.1-1.3.2.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/qaO9Dqpu/versions/LX5fWOvU/DynamicTreesPlus-neoforge-1.21.1-1.3.2.jar",
+                    "id": "LX5fWOvU",
+                    "parent_id": "qaO9Dqpu",
+                    "hashes": {
+                        "sha512": "e5ccd43fb43c6d1417fcc070f87a15a606ed062415bd00e72a8fb8ea30b195f5a23f5629e17844e232368653f0cd2bfd48d77b71aedd46fe64a92e7e7c731a76",
+                        "sha1": "9f261be4cb8f83ffbc126f7198cdbe297f2b2166"
+                    },
+                    "required_dependencies": [
+                        "vdjF5PL5"
+                    ],
+                    "size": 530533,
+                    "date_published": "2026-03-01T23:29:11.082250Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "1dkVb1XJmFzB9qug",
             "type": "MOD",
             "side": "BOTH",
