@@ -6927,44 +6927,6 @@
             ]
         },
         {
-            "pakku_id": "TYZpMxSnJBfTNDS4",
-            "type": "MOD",
-            "side": "BOTH",
-            "slug": {
-                "modrinth": "distanthorizons"
-            },
-            "name": {
-                "modrinth": "Distant Horizons"
-            },
-            "id": {
-                "modrinth": "uCdwusMi"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar",
-                    "mc_versions": [
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "fabric",
-                        "neoforge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/uCdwusMi/versions/9w34y8ai/DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar",
-                    "id": "9w34y8ai",
-                    "parent_id": "uCdwusMi",
-                    "hashes": {
-                        "sha512": "d14b32d3fd143a06514d6ad388eee11e9d657c84e1a937aaf8d033b1137fb43ef8b05cff1011a994cc42f3106823c51234f8bc18d72bb05bc317a20ea83c50ed",
-                        "sha1": "4357b4d19fab818780c94f0e43dad1cc931634b2"
-                    },
-                    "required_dependencies": [],
-                    "size": 28289212,
-                    "date_published": "2026-09-29T00:04:31.528515Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "xmzMcdXEoARqnAcJ",
             "type": "MOD",
             "slug": {
@@ -7151,6 +7113,87 @@
                     ],
                     "size": 176414,
                     "date_published": "2026-09-15T16:24:14.708542Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "7uIfDNvj8OmcLcJD",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "dynamictrees"
+            },
+            "name": {
+                "modrinth": "Dynamic Trees"
+            },
+            "id": {
+                "modrinth": "vdjF5PL5"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "dynamictrees-neoforge-1.21.1-1.7.2.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/vdjF5PL5/versions/G4uJ0UA0/dynamictrees-neoforge-1.21.1-1.7.2.jar",
+                    "id": "G4uJ0UA0",
+                    "parent_id": "vdjF5PL5",
+                    "hashes": {
+                        "sha512": "1faa5f292078fbae45fd8ee9873d22e13522a883f6650e71d1f4755ccfe5c363f606e0d4dc422384553483043883002136921ce5efb544c70d412affb2da076f",
+                        "sha1": "c16fae939c0f305af46ad585150a33565a06129e"
+                    },
+                    "required_dependencies": [],
+                    "size": 3399913,
+                    "date_published": "2026-06-10T16:29:20.737409Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "9BH0l9mFLWqQ4fml",
+            "pakku_links": [
+                "duAoXOBixlYbgNj0",
+                "7uIfDNvj8OmcLcJD"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "dynamic-trees-terralith"
+            },
+            "name": {
+                "modrinth": "Dynamic Trees - Terralith"
+            },
+            "id": {
+                "modrinth": "o8eM9Cnp"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "dtterralith-1.3.0.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/o8eM9Cnp/versions/L7qfjzNn/dtterralith-1.3.0.jar",
+                    "id": "L7qfjzNn",
+                    "parent_id": "o8eM9Cnp",
+                    "hashes": {
+                        "sha512": "216d3e65aff5f9b51fe78a81cd34e1c43dc786905dc95d715d7a5698172933e5abc3b337e4c6757349e83cd74f3ee53dabcc3ddddd189799b255908c1a2a32e2",
+                        "sha1": "0fb34ea2c594d6180eae9fd4cd6b416d662cf8a9"
+                    },
+                    "required_dependencies": [
+                        "8oi3bsk5",
+                        "vdjF5PL5"
+                    ],
+                    "size": 502351,
+                    "date_published": "2026-01-23T20:17:21.063831Z"
                 }
             ]
         },
@@ -10579,6 +10622,48 @@
             ]
         },
         {
+            "pakku_id": "M11JYM2Qf04UsNBb",
+            "pakku_links": [
+                "1T6vmfEeWNpjwsPl"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "tectonic"
+            },
+            "name": {
+                "modrinth": "Tectonic"
+            },
+            "id": {
+                "modrinth": "lWDHr9jE"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "tectonic-3.0.28-neoforge-21.1.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/lWDHr9jE/versions/n4iyW7aB/tectonic-3.0.28-neoforge-21.1.jar",
+                    "id": "n4iyW7aB",
+                    "parent_id": "lWDHr9jE",
+                    "hashes": {
+                        "sha512": "e07b9cb54f078b7bf74c925c5cebd6643f0b4c210b8f94474e68659b69468ece7d61432f70eafe7abaa1dfa798e4638aad297987c121dc127588c2623b7f7a81",
+                        "sha1": "db15156eec4320c2997c4dd4948119472de01224"
+                    },
+                    "required_dependencies": [
+                        "XaDC71GB"
+                    ],
+                    "size": 451757,
+                    "date_published": "2026-09-11T03:42:57.590112Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "Z2FJ5VauzuTYY01e",
             "pakku_links": [
                 "JFE2tQqsP1OmlIOn",
@@ -10659,6 +10744,190 @@
                     ],
                     "size": 119144,
                     "date_published": "2026-10-16T13:10:49.440Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "7pleePnPQaqXl1Wd",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "terrablender"
+            },
+            "name": {
+                "modrinth": "TerraBlender"
+            },
+            "id": {
+                "modrinth": "kkmrDlKT"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "beta",
+                    "url": "https://cdn.modrinth.com/data/kkmrDlKT/versions/6e8GCrLb/TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
+                    "id": "6e8GCrLb",
+                    "parent_id": "kkmrDlKT",
+                    "hashes": {
+                        "sha512": "9d4b2a1be5139c0fb2fad92ed21805b17d9e83b6ea48e637e018bb14063c1823a206390755dbfe8d025c20fd62ac11cdd84db53ddb956dabaeda01bff57bac50",
+                        "sha1": "744394d979b422be560babf9df7a6800ede9ac5b"
+                    },
+                    "required_dependencies": [],
+                    "size": 120365,
+                    "date_published": "2025-01-05T04:27:50.603937Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "5GlDIwFpWXrLbHmP",
+            "pakku_links": [
+                "7pleePnPQaqXl1Wd"
+            ],
+            "type": "MOD",
+            "side": "SERVER",
+            "slug": {
+                "modrinth": "terrablenderfix"
+            },
+            "name": {
+                "modrinth": "TerraBlenderFix"
+            },
+            "id": {
+                "modrinth": "t2pgJYye"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "terrablenderfix-neoforge-1.21.1-0.0.1.jar",
+                    "mc_versions": [
+                        "1.21",
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/t2pgJYye/versions/mj0Dc8K5/terrablenderfix-neoforge-1.21.1-0.0.1.jar",
+                    "id": "mj0Dc8K5",
+                    "parent_id": "t2pgJYye",
+                    "hashes": {
+                        "sha512": "b54de742dec0d9227b1ac805f749850376a5ef89fc3d7370ab85ec96c509e63e00fc26c94eb56b91cbdd4408a01ac83b4b1571080c7dfa5fb2b0a71fe6a05c2d",
+                        "sha1": "90a0b2d9335817566552607aa148e3b489fdc621"
+                    },
+                    "required_dependencies": [
+                        "kkmrDlKT"
+                    ],
+                    "size": 15278,
+                    "date_published": "2024-09-19T07:06:42.525779Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "duAoXOBixlYbgNj0",
+            "pakku_links": [
+                "1T6vmfEeWNpjwsPl"
+            ],
+            "type": "MOD",
+            "side": "SERVER",
+            "slug": {
+                "modrinth": "terralith"
+            },
+            "name": {
+                "modrinth": "Terralith"
+            },
+            "id": {
+                "modrinth": "8oi3bsk5"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "Terralith_1.21.1_v2.6.2_Neoforge.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/8oi3bsk5/versions/IY93YaEe/Terralith_1.21.1_v2.6.2_Neoforge.jar",
+                    "id": "IY93YaEe",
+                    "parent_id": "8oi3bsk5",
+                    "hashes": {
+                        "sha512": "35298f1682567f63dc16658b04cee5498b30819f1c05f9712b4480d7f5eb17059db3b13ab14f81a05fe257149d11ced2cce2030d3727c1747edd8657c53e2a85",
+                        "sha1": "d4a9fe71b841f70edfb4b280f9bf5c58e4a28224"
+                    },
+                    "required_dependencies": [
+                        "XaDC71GB"
+                    ],
+                    "size": 2814865,
+                    "date_published": "2026-06-09T17:51:45.710718Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "uR6EloucX0xmjdGZ",
+            "type": "MOD",
+            "side": "SERVER",
+            "slug": {
+                "modrinth": "terralith-restoned"
+            },
+            "name": {
+                "modrinth": "Terralith: ReStoned"
+            },
+            "id": {
+                "modrinth": "oTQsXi8U"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "Terralith_ReStoned_v1.3.1.jar",
+                    "mc_versions": [
+                        "1.20",
+                        "1.20.1",
+                        "1.20.2",
+                        "1.20.3",
+                        "1.20.4",
+                        "1.20.5",
+                        "1.20.6",
+                        "1.21",
+                        "1.21.1",
+                        "1.21.10",
+                        "1.21.11",
+                        "1.21.2",
+                        "1.21.3",
+                        "1.21.4",
+                        "1.21.5",
+                        "1.21.6",
+                        "1.21.7",
+                        "1.21.8",
+                        "1.21.9",
+                        "26.1",
+                        "26.1.1",
+                        "26.1.2",
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "forge",
+                        "neoforge",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/oTQsXi8U/versions/9wwdRqkT/Terralith_ReStoned_v1.3.1.jar",
+                    "id": "9wwdRqkT",
+                    "parent_id": "oTQsXi8U",
+                    "hashes": {
+                        "sha512": "64b6499aa08a174be45c080ed5d7e688195601708e7aa9ed443c4f7bd6e7777951002fa135023b6b85a9e2cde704e1fda9a6a81dc306dffbbca829b85653f542",
+                        "sha1": "66ba79dd83e459c1a47b77d041d56424b6978e7c"
+                    },
+                    "required_dependencies": [],
+                    "size": 9492,
+                    "date_published": "2026-03-29T14:09:36.517244Z"
                 }
             ]
         },
@@ -10895,48 +11164,6 @@
                     ],
                     "size": 169363,
                     "date_published": "2026-10-22T16:08:24.216286Z"
-                }
-            ]
-        },
-        {
-            "pakku_id": "JK8FPJO7wZpIpozE",
-            "pakku_links": [
-                "TYZpMxSnJBfTNDS4"
-            ],
-            "type": "MOD",
-            "side": "BOTH",
-            "slug": {
-                "modrinth": "turbo-for-distant-horizons"
-            },
-            "name": {
-                "modrinth": "Turbo for Distant Horizons"
-            },
-            "id": {
-                "modrinth": "hPK04GEA"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "dhturbo-neoforge-1.21.1-1.6.0.jar",
-                    "mc_versions": [
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "neoforge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/hPK04GEA/versions/3keXgHug/dhturbo-neoforge-1.21.1-1.6.0.jar",
-                    "id": "3keXgHug",
-                    "parent_id": "hPK04GEA",
-                    "hashes": {
-                        "sha512": "bcf0bd16656edc9545b171ef4f8ddb42a8a733a407e8a051c76e18d235f2b7a3816c5ccfc789648d606f73344dc80806daac4b0ab495ce74889c589636e68da3",
-                        "sha1": "f556b5497262e9d78b161493c295c28285680da2"
-                    },
-                    "required_dependencies": [
-                        "uCdwusMi"
-                    ],
-                    "size": 453677,
-                    "date_published": "2026-11-07T00:20:40.142810Z"
                 }
             ]
         },
