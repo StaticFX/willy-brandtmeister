@@ -6927,6 +6927,44 @@
             ]
         },
         {
+            "pakku_id": "PlIwSgLRZipsveF4",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "distanthorizons"
+            },
+            "name": {
+                "modrinth": "Distant Horizons"
+            },
+            "id": {
+                "modrinth": "uCdwusMi"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/uCdwusMi/versions/9w34y8ai/DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar",
+                    "id": "9w34y8ai",
+                    "parent_id": "uCdwusMi",
+                    "hashes": {
+                        "sha512": "d14b32d3fd143a06514d6ad388eee11e9d657c84e1a937aaf8d033b1137fb43ef8b05cff1011a994cc42f3106823c51234f8bc18d72bb05bc317a20ea83c50ed",
+                        "sha1": "4357b4d19fab818780c94f0e43dad1cc931634b2"
+                    },
+                    "required_dependencies": [],
+                    "size": 28289212,
+                    "date_published": "2026-09-29T00:04:31.528515Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "xmzMcdXEoARqnAcJ",
             "type": "MOD",
             "slug": {
@@ -10048,6 +10086,50 @@
             ]
         },
         {
+            "pakku_id": "XRhn2DtHrRJVUGjC",
+            "pakku_links": [
+                "R2f6la4al3BwD1hk",
+                "QoHxL1FNsocWxb4g"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "ssrd"
+            },
+            "name": {
+                "modrinth": "Separate Sable Render Distance (Create Aeronautics Addon)"
+            },
+            "id": {
+                "modrinth": "fJ183v3D"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "SSRD-2.1.0-1.21.1.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "beta",
+                    "url": "https://cdn.modrinth.com/data/fJ183v3D/versions/jwAbL8a9/SSRD-2.1.0-1.21.1.jar",
+                    "id": "jwAbL8a9",
+                    "parent_id": "fJ183v3D",
+                    "hashes": {
+                        "sha512": "d4005a6a326ac8e3c9cb9f4232997d13aacb88b8100a32686f046d9555a8a3adf83d26140b11ef62249e5be6b0ff552bac09bad78dc04cac8538af49d2cf42bc",
+                        "sha1": "e2b17ba94269f7d8cb460ac481bc7de85cc902e2"
+                    },
+                    "required_dependencies": [
+                        "AANobbMI",
+                        "T9PomCSv"
+                    ],
+                    "size": 101140,
+                    "date_published": "2026-11-27T21:50:47.666317Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "fuH6PxZYUmXJJYld",
             "type": "MOD",
             "slug": {
@@ -10832,7 +10914,7 @@
                 "7pleePnPQaqXl1Wd"
             ],
             "type": "MOD",
-            "side": "SERVER",
+            "side": "BOTH",
             "slug": {
                 "modrinth": "terrablenderfix"
             },
@@ -10875,7 +10957,7 @@
                 "1T6vmfEeWNpjwsPl"
             ],
             "type": "MOD",
-            "side": "SERVER",
+            "side": "BOTH",
             "slug": {
                 "modrinth": "terralith"
             },
@@ -10914,7 +10996,7 @@
         {
             "pakku_id": "uR6EloucX0xmjdGZ",
             "type": "MOD",
-            "side": "SERVER",
+            "side": "BOTH",
             "slug": {
                 "modrinth": "terralith-restoned"
             },
@@ -11684,6 +11766,48 @@
                     "required_dependencies": [],
                     "size": 7308,
                     "date_published": "2026-04-24T10:13:04.157941Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "7ySgJ5Yh0Z2Ob3XS",
+            "pakku_links": [
+                "WN8B4SpcLDPra4Pf"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "xaeros-minimap-distant-horizons-compat"
+            },
+            "name": {
+                "modrinth": "Xaero's Minimap Distant Horizons Compat"
+            },
+            "id": {
+                "modrinth": "8uj3nhlZ"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "horizonmaps-neoforge-1.21.1-1.2.0.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/8uj3nhlZ/versions/kNtSYogO/horizonmaps-neoforge-1.21.1-1.2.0.jar",
+                    "id": "kNtSYogO",
+                    "parent_id": "8uj3nhlZ",
+                    "hashes": {
+                        "sha512": "9248eb8564c6ad4d7bd6fc55e4b47090d06c6aaa0d8e42529eb1b68e1d9b3894b01c62ebb56e4529294e727c45ea5f704ca0a35f45e65a71f221dc3ea14fce50",
+                        "sha1": "f5d054ca97b90a76d3307457c90775a78a7a9863"
+                    },
+                    "required_dependencies": [
+                        "NcUtCpym"
+                    ],
+                    "size": 68610,
+                    "date_published": "2026-10-02T23:51:42.224374Z"
                 }
             ]
         },

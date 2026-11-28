@@ -4,5 +4,16 @@
     "overrides": [
         "config",
         "defaultconfigs"
-    ]
+    ],
+    "projects": {
+        "terralith": {
+            "side": "BOTH"
+        },
+        "terralith-restoned": {
+            "side": "BOTH"
+        },
+        "terrablenderfix": {
+            "side": "BOTH"
+        }
+    }
 }
