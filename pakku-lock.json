@@ -2079,7 +2079,8 @@
             "pakku_links": [
                 "W1m08feQ6caoBRt4",
                 "QWkukK7zq3I1jO3j",
-                "HvWIlVqq3arrfCf2"
+                "HvWIlVqq3arrfCf2",
+                "pRtN1P0TKohhjNWA"
             ],
             "type": "MOD",
             "side": "BOTH",
@@ -2959,6 +2960,85 @@
                     ],
                     "size": 3771506,
                     "date_published": "2026-06-22T22:26:12.060170Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "21qYasNKotbaNFMX",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "create-big-cannons-advanced-technologies"
+            },
+            "name": {
+                "modrinth": "Create Big Cannons: Advanced Technologies"
+            },
+            "id": {
+                "modrinth": "pTfszyXD"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "cbc_at_Neoforge_1.21.1_0.1.4c.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/pTfszyXD/versions/ds01YFge/cbc_at_Neoforge_1.21.1_0.1.4c.jar",
+                    "id": "ds01YFge",
+                    "parent_id": "pTfszyXD",
+                    "hashes": {
+                        "sha512": "5e94655294b568e08e7d04de7ce369811baad3c01355a614e04933c5c46e6f33700cc44688e9038b61ded245c8bb1cd0c01d14ab8369898ac3a0dfb263a7deed",
+                        "sha1": "c209e451ae6830dc2cc83c3b3cc9cb0490778998"
+                    },
+                    "required_dependencies": [],
+                    "size": 1438535,
+                    "date_published": "2026-05-02T09:52:03.772198Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "pRtN1P0TKohhjNWA",
+            "pakku_links": [
+                "HvWIlVqq3arrfCf2"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "create-big-cannons-going-ballistic"
+            },
+            "name": {
+                "modrinth": "Create Big Cannons: Going Ballistic"
+            },
+            "id": {
+                "modrinth": "xxaCKdq3"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "cbc_going_ballistic-0.3.3.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "beta",
+                    "url": "https://cdn.modrinth.com/data/xxaCKdq3/versions/jZYqOybZ/cbc_going_ballistic-0.3.3.jar",
+                    "id": "jZYqOybZ",
+                    "parent_id": "xxaCKdq3",
+                    "hashes": {
+                        "sha512": "5cdff917ad47a538998b4b0852185e91bf6c329133a294d0c0dc1b43b81568f38b03c7352e23abca4abf65e49960a513217eb8c691d640c4583976fe8d41d8c4",
+                        "sha1": "e111a251788801bccb84013c658a2205e958a49e"
+                    },
+                    "required_dependencies": [
+                        "GWp4jCJj"
+                    ],
+                    "size": 214838,
+                    "date_published": "2026-11-15T19:45:57.173403Z"
                 }
             ]
         },
@@ -6739,6 +6819,43 @@
                     ],
                     "size": 382883,
                     "date_published": "2026-03-23T20:37:41.733223Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "254NtJ1ibZAoUR6m",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "create-the-air-war"
+            },
+            "name": {
+                "modrinth": "Create: The Air War"
+            },
+            "id": {
+                "modrinth": "GMrNnOis"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "create_the_air_wars-5.00.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/GMrNnOis/versions/moqz93W3/create_the_air_wars-5.00.jar",
+                    "id": "moqz93W3",
+                    "parent_id": "GMrNnOis",
+                    "hashes": {
+                        "sha512": "be45b4cfa6db193799f42620a7c13d63bfb4ff8bf583fd04617f883233a4e58225c092fb4453e72856205b3adaafebf52e952c5bf232ea8188e86acd142fc96c",
+                        "sha1": "d725b4b8cb2ef1de64ff7f593a8c0de06de6c1b9"
+                    },
+                    "required_dependencies": [],
+                    "size": 21313903,
+                    "date_published": "2026-09-23T10:47:18.217046Z"
                 }
             ]
         },
