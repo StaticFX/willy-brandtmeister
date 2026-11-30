@@ -2286,6 +2286,52 @@
             ]
         },
         {
+            "pakku_id": "fSdD9qUYWphdWbLK",
+            "pakku_links": [
+                "HeQfzaGjVHkk5lGH",
+                "QWkukK7zq3I1jO3j",
+                "QoHxL1FNsocWxb4g"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "create-aeronautics-physics-gantry"
+            },
+            "name": {
+                "modrinth": "Create Aeronautics Physics Gantry"
+            },
+            "id": {
+                "modrinth": "tptzZZl3"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "createaerophysicsgantry-1.2.1.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/tptzZZl3/versions/8IcRtSU0/createaerophysicsgantry-1.2.1.jar",
+                    "id": "8IcRtSU0",
+                    "parent_id": "tptzZZl3",
+                    "hashes": {
+                        "sha512": "37e1dd473bd491934e6ff4473904406d1f9f7d279e55b1b8190ff0cc3165ff5b0c9e519e6d638b28f672dab0b59fc8741eecd17089b53391b315bd9f3ef61f1e",
+                        "sha1": "8b94c1e291c76e258e1f653c40804aa4e2f259e0"
+                    },
+                    "required_dependencies": [
+                        "LNytGWDc",
+                        "oWaK0Q19",
+                        "T9PomCSv"
+                    ],
+                    "size": 237656,
+                    "date_published": "2026-11-12T02:59:10.282739Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "ICl4zFjpzO9BZGKo",
             "type": "MOD",
             "side": "BOTH",
@@ -2413,6 +2459,43 @@
             ]
         },
         {
+            "pakku_id": "u78WPmo77Xm4XyiC",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "create-aeronautics-compact-controls"
+            },
+            "name": {
+                "modrinth": "Create Aeronautics: Compact Controls"
+            },
+            "id": {
+                "modrinth": "Se3H3xEe"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "aerocompact-1.0-pre-release.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "beta",
+                    "url": "https://cdn.modrinth.com/data/Se3H3xEe/versions/o6WSuJTg/aerocompact-1.0-pre-release.jar",
+                    "id": "o6WSuJTg",
+                    "parent_id": "Se3H3xEe",
+                    "hashes": {
+                        "sha512": "7d12b68b134b00420fa991243d0b1c016f26fd54a626a60d6ab73af620b4e66921e4838399d725bc96328d82bd2cb3d93713524c5a6606e8ae8b254fc2725989",
+                        "sha1": "a697dbb62267ae6f0fa1696b4b263d867e7d7afa"
+                    },
+                    "required_dependencies": [],
+                    "size": 313851,
+                    "date_published": "2026-09-13T12:18:55.332003Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "61kNmBzHKqGDfpwS",
             "pakku_links": [
                 "QoHxL1FNsocWxb4g"
@@ -2502,6 +2585,50 @@
             ]
         },
         {
+            "pakku_id": "dUJwo9hUkLu9vDva",
+            "pakku_links": [
+                "QWkukK7zq3I1jO3j",
+                "HeQfzaGjVHkk5lGH"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "create-aeronautics-gyroscope-stabilizers"
+            },
+            "name": {
+                "modrinth": "Create Aeronautics: Gyro Stabilizers"
+            },
+            "id": {
+                "modrinth": "JcEFpckH"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "Create Aeronautics Gyroscope Stabilizers.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/JcEFpckH/versions/9P9dNVUn/Create Aeronautics Gyroscope Stabilizers.jar",
+                    "id": "9P9dNVUn",
+                    "parent_id": "JcEFpckH",
+                    "hashes": {
+                        "sha512": "5f763963b5e11863980494b9e140437512d91f7033adc0cb80af8a784579792f34c6691ed2787d02160c3a1dabc07a509d7109e62d7d7535ad53309426d774cb",
+                        "sha1": "2629c09571cf4378c99b76dad57780e04ae9f619"
+                    },
+                    "required_dependencies": [
+                        "oWaK0Q19",
+                        "LNytGWDc"
+                    ],
+                    "size": 300793,
+                    "date_published": "2026-04-28T12:08:26.217173Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "4W17i8dOKmpT06KB",
             "type": "MOD",
             "side": "BOTH",
@@ -2535,6 +2662,99 @@
                     "required_dependencies": [],
                     "size": 133486,
                     "date_published": "2026-04-28T15:46:14.144468Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "G8UBk5KAHGyct9Dn",
+            "pakku_links": [
+                "QoHxL1FNsocWxb4g",
+                "A467tNEBj8XMGqDc",
+                "QWkukK7zq3I1jO3j"
+            ],
+            "type": "MOD",
+            "side": "SERVER",
+            "slug": {
+                "modrinth": "create-aeronautics-rechiseled-compatibility"
+            },
+            "name": {
+                "modrinth": "Create Aeronautics: Rechiseled Compatibility"
+            },
+            "id": {
+                "modrinth": "ub0jAGhg"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "create-aeronautics-rechiseled-compat-1.21.1-1.2.2.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/ub0jAGhg/versions/b6O6XLL6/create-aeronautics-rechiseled-compat-1.21.1-1.2.2.jar",
+                    "id": "b6O6XLL6",
+                    "parent_id": "ub0jAGhg",
+                    "hashes": {
+                        "sha512": "0a0cc1a51602b59a49fc5b316c8b7356bd307b4e0ed33d1485e22cae51b9bcc9ac1637067fd4c833699b7f3785d6f156723bccabc90f85c4044c37e8efe96db4",
+                        "sha1": "80083f94d278ddba23d43a92cd8a0de584a5a087"
+                    },
+                    "required_dependencies": [
+                        "T9PomCSv",
+                        "B0g2vT6l",
+                        "oWaK0Q19"
+                    ],
+                    "size": 18500,
+                    "date_published": "2026-05-01T19:40:38.799891Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "9G8WAqfPuoOp9GDK",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "create-stabilized"
+            },
+            "name": {
+                "modrinth": "Create Aeronautics: Stabilized"
+            },
+            "id": {
+                "modrinth": "vRmgUJhP"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "stabilized-1.0.3b.jar",
+                    "mc_versions": [
+                        "1.21.11",
+                        "1.21.10",
+                        "1.21.9",
+                        "1.21.8",
+                        "1.21.7",
+                        "1.21.6",
+                        "1.21.5",
+                        "1.21.4",
+                        "1.21.3",
+                        "1.21.2",
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/vRmgUJhP/versions/QG4l5Fcw/stabilized-1.0.3b.jar",
+                    "id": "QG4l5Fcw",
+                    "parent_id": "vRmgUJhP",
+                    "hashes": {
+                        "sha512": "80f9d93dc219f834f8b944d5f7ff7096cc452fd4ac06412bb71614bc525966b961cb3d843c0e04561110df50e713be992d84f5b658560aeb5c9c6b6a19202b6c",
+                        "sha1": "f3fc39f412ab8239051ae5ed7da8769d42e915b5"
+                    },
+                    "required_dependencies": [],
+                    "size": 737389,
+                    "date_published": "2026-11-03T16:59:05.005105Z"
                 }
             ]
         },
@@ -4560,6 +4780,52 @@
             ]
         },
         {
+            "pakku_id": "9IjExXSYuyUrWuvz",
+            "pakku_links": [
+                "QoHxL1FNsocWxb4g",
+                "QWkukK7zq3I1jO3j",
+                "HeQfzaGjVHkk5lGH"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "compact-additions"
+            },
+            "name": {
+                "modrinth": "Create: Compact Additions"
+            },
+            "id": {
+                "modrinth": "B15pZdbw"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "compact_additions-2.3.1.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/B15pZdbw/versions/iuPRTPSo/compact_additions-2.3.1.jar",
+                    "id": "iuPRTPSo",
+                    "parent_id": "B15pZdbw",
+                    "hashes": {
+                        "sha512": "102b0c6a387c4791ee71a0846de00c6ad7699cd19504382f029d76268e3d8e01f2730aef9c379b9decc0f718f6c852799cce289808e7e3faa66ec07ba3b7420b",
+                        "sha1": "1c877a0cac6dc58345813df3826a1496d072f802"
+                    },
+                    "required_dependencies": [
+                        "T9PomCSv",
+                        "oWaK0Q19",
+                        "LNytGWDc"
+                    ],
+                    "size": 620712,
+                    "date_published": "2026-11-28T21:32:37.435090Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "BY32QXturEMpWjG7",
             "type": "MOD",
             "side": "BOTH",
@@ -5521,6 +5787,52 @@
                     ],
                     "size": 1819221,
                     "date_published": "2026-07-24T17:21:58.764966Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "yEieJOpiEcz4bie5",
+            "pakku_links": [
+                "QWkukK7zq3I1jO3j",
+                "QoHxL1FNsocWxb4g",
+                "HeQfzaGjVHkk5lGH"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "create-hangars"
+            },
+            "name": {
+                "modrinth": "Create: Hangars (Aeronautics)"
+            },
+            "id": {
+                "modrinth": "en3HEaOT"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "create-hangars-V1.0.0.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/en3HEaOT/versions/3IYW39g2/create-hangars-V1.0.0.jar",
+                    "id": "3IYW39g2",
+                    "parent_id": "en3HEaOT",
+                    "hashes": {
+                        "sha512": "c3867cde779e943ddb7ecdfcefddf2714bc450d4c942bcb5283fc7515ab5cfc4fa4055de24f47a4f6a70e7decbff13d4e592c08f43b2a7706fc134219156ef51",
+                        "sha1": "523ca07478b4b0b047a99c80e0e5a9ec3e9dde3e"
+                    },
+                    "required_dependencies": [
+                        "oWaK0Q19",
+                        "T9PomCSv",
+                        "LNytGWDc"
+                    ],
+                    "size": 483973,
+                    "date_published": "2026-04-27T09:08:49.095931Z"
                 }
             ]
         },
