@@ -1414,6 +1414,41 @@
             ]
         },
         {
+            "pakku_id": "2wHzl32zwli3mHWY",
+            "type": "MOD",
+            "side": "SERVER",
+            "slug": {
+                "curseforge": "1837277"
+            },
+            "name": {
+                "curseforge": "CBC: Machines of War"
+            },
+            "id": {
+                "curseforge": "1837277"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "cbc_machines_of_war-0.2.0.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "beta",
+                    "url": "https://edge.forgecdn.net/files/9916/244/cbc_machines_of_war-0.2.0.jar",
+                    "id": "9916244",
+                    "parent_id": "1837277",
+                    "hashes": {
+                        "sha1": "af6d3d23b87bb7fcf11945f48c3c70e7274bffc1"
+                    },
+                    "size": 8311397,
+                    "date_published": "2026-11-29T18:18:45.430Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "WFOS1QUkkNtRpyrF",
             "type": "MOD",
             "side": "BOTH",
