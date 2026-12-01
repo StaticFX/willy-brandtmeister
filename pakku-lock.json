@@ -2592,6 +2592,41 @@
             ]
         },
         {
+            "pakku_id": "4FVsrRFilsaLMaSe",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "curseforge": "1828145"
+            },
+            "name": {
+                "curseforge": "Create Aeronautics: Heavy Suspension"
+            },
+            "id": {
+                "curseforge": "1828145"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "cheavysuspension-1.0.1.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/9858/26/cheavysuspension-1.0.1.jar",
+                    "id": "9858026",
+                    "parent_id": "1828145",
+                    "hashes": {
+                        "sha1": "21072b3cdc1cf22b3a8f0eb37f156b18d9b3d4cf"
+                    },
+                    "size": 409639,
+                    "date_published": "2026-11-27T23:22:19.777Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "4W17i8dOKmpT06KB",
             "type": "MOD",
             "side": "BOTH",
