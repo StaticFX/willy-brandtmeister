@@ -12357,6 +12357,44 @@
             ]
         },
         {
+            "pakku_id": "O4j2H1uHbiYGeZ2F",
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "entitytexturefeatures"
+            },
+            "name": {
+                "modrinth": "[ETF] Entity Texture Features"
+            },
+            "id": {
+                "modrinth": "BVzZfTc1"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "entity_texture_features-7.2.8-1.21-neoforge.jar",
+                    "mc_versions": [
+                        "1.21",
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/POS2TzMU/entity_texture_features-7.2.8-1.21-neoforge.jar",
+                    "id": "POS2TzMU",
+                    "parent_id": "BVzZfTc1",
+                    "hashes": {
+                        "sha512": "5997b20db4a0ed29d8199bdedf0fa2e9c31c3810b86de2a08edb90af8a8eae022da2cfe15bd7b9e36f7db79ef8cf70c7b4d68e863b1152933ee8ccf24e2572f6",
+                        "sha1": "f783bb7fee47232bf71c1e47537b3918cb8ee65d"
+                    },
+                    "required_dependencies": [],
+                    "size": 818036,
+                    "date_published": "2026-11-29T05:47:32.059263Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "qr8yJVKrU0pScVsc",
             "type": "MOD",
             "side": "BOTH",
