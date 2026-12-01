@@ -6197,6 +6197,9 @@
         },
         {
             "pakku_id": "SARd6eQpJX5d0CO9",
+            "pakku_links": [
+                "ph1xys7FyYIP5CG9"
+            ],
             "type": "MOD",
             "side": "BOTH",
             "slug": {
@@ -9188,6 +9191,43 @@
                     "required_dependencies": [],
                     "size": 8019175,
                     "date_published": "2026-11-07T16:21:19.461926Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "ph1xys7FyYIP5CG9",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "linear-bearings-fix"
+            },
+            "name": {
+                "modrinth": "Linear Bearings Fix"
+            },
+            "id": {
+                "modrinth": "xLxyRluH"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "linearbearingsfix-1.0.3.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/xLxyRluH/versions/MQ6XuOMQ/linearbearingsfix-1.0.3.jar",
+                    "id": "MQ6XuOMQ",
+                    "parent_id": "xLxyRluH",
+                    "hashes": {
+                        "sha512": "a468de73f1cd009cd7ad522e7c998d68ad2cdb397359e42e9872a172a1dbcbd0117c712d6ed7ed6fc94b6a9f5788e5cb9234b553f0f018269855844e1c2b00e9",
+                        "sha1": "035f3e0654522796aab12ba9161fe5e7fbeb9fa3"
+                    },
+                    "required_dependencies": [],
+                    "size": 28688,
+                    "date_published": "2026-08-15T22:24:00.045576Z"
                 }
             ]
         },
