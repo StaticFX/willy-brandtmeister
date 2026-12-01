@@ -2845,6 +2845,43 @@
             ]
         },
         {
+            "pakku_id": "MR6mvKBvjHgQTP7S",
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "create-aeronautics-vapor-trails"
+            },
+            "name": {
+                "modrinth": "Create Aeronautics: Vapor Trails"
+            },
+            "id": {
+                "modrinth": "MuzFaOWv"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "vaportrails-2.4.0.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/MuzFaOWv/versions/dr8kBf9e/vaportrails-2.4.0.jar",
+                    "id": "dr8kBf9e",
+                    "parent_id": "MuzFaOWv",
+                    "hashes": {
+                        "sha512": "c9793fac5984a683bcd4c3c8f83a803cc1c305558a42e9175863806e873db44b9dc3d52d26c75209b51c1205cc71e5b8c5259e51db695de7fa524dda6be39c0d",
+                        "sha1": "c8277dc2dccee0be5bfcb5ae88ed38e867183151"
+                    },
+                    "required_dependencies": [],
+                    "size": 120313,
+                    "date_published": "2026-08-23T14:47:02.804047Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "WE8utB37agvMXJOw",
             "type": "MOD",
             "slug": {
