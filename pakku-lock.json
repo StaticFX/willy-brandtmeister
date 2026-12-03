@@ -10353,6 +10353,48 @@
             ]
         },
         {
+            "pakku_id": "5F7e7xsBmABXE7jo",
+            "pakku_links": [
+                "SspbWLcB5gFubrfM"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "quark"
+            },
+            "name": {
+                "modrinth": "Quark"
+            },
+            "id": {
+                "modrinth": "qnQsVE2z"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "Quark-4.1-489.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/qnQsVE2z/versions/PVhkl2hW/Quark-4.1-489.jar",
+                    "id": "PVhkl2hW",
+                    "parent_id": "qnQsVE2z",
+                    "hashes": {
+                        "sha512": "7ca043eb92385cd56ffc3da33448026e6326fe7c30c3bdc5a36ece70ec858572bb40780055d6b8b6c3259beba66973de3d0047c6156aac46a334dea6eddf3055",
+                        "sha1": "c23224423393312f5feaa25e8cd869fbb44b2f77"
+                    },
+                    "required_dependencies": [
+                        "MVARlG2f"
+                    ],
+                    "size": 13836984,
+                    "date_published": "2026-11-25T03:05:13.712587Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "GN7L3RKR0Dbk309Y",
             "type": "MOD",
             "side": "CLIENT",
@@ -12626,6 +12668,43 @@
                     "required_dependencies": [],
                     "size": 1118651,
                     "date_published": "2026-01-09T16:34:35.988599Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "SspbWLcB5gFubrfM",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "zeta"
+            },
+            "name": {
+                "modrinth": "Zeta"
+            },
+            "id": {
+                "modrinth": "MVARlG2f"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "Zeta-1.1-41.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/MVARlG2f/versions/K1ud4eOu/Zeta-1.1-41.jar",
+                    "id": "K1ud4eOu",
+                    "parent_id": "MVARlG2f",
+                    "hashes": {
+                        "sha512": "a2953ae352d94a62a5d1f0a68cf858611eed2434ce66225aa85ad7720deda2264955a9152bd71a3fb78fda9063cf61cfe842c2068969d082bc70d39c6ab9af5b",
+                        "sha1": "494fda38fd83341e5b72d026e79218e61c2d9212"
+                    },
+                    "required_dependencies": [],
+                    "size": 763764,
+                    "date_published": "2026-11-25T03:01:52.947960Z"
                 }
             ]
         },
